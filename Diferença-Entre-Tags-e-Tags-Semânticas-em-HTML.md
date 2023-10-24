@@ -58,4 +58,10 @@ A diferença entre tags e tags semânticas em HTML é significativa em termos de
 1. HTML Living Standard. (https://html.spec.whatwg.org/)
 2. MDN Web Docs - HTML. (https://developer.mozilla.org/en-US/docs/Web/HTML)
 
----
+--------
+
+As "tags" em HTML são elementos de marcação usados para estruturar e definir o conteúdo de uma página da web. Elas são essenciais para criar a estrutura e o layout de uma página, como `<div>`, `<p>`, `<h1>`, entre outras.
+
+As "tags semânticas" em HTML são um subconjunto de tags que foram introduzidas nas versões mais recentes do HTML (HTML5) e são projetadas para fornecer significado semântico ao conteúdo da página. Elas ajudam a descrever melhor a estrutura e o significado do conteúdo, tornando-o mais acessível para leitores de tela e mecanismos de busca. Alguns exemplos de tags semânticas incluem `<header>`, `<nav>`, `<article>`, `<section>`, `<footer>`, entre outras.
+
+A principal diferença entre as duas é que as tags semânticas têm um significado específico em relação ao conteúdo que envolvem, enquanto as tags não semânticas são mais genéricas e destinadas principalmente a definir a estrutura visual da página. O uso de tags semânticas ajuda a melhorar a acessibilidade e a compreensão do conteúdo por parte dos motores de busca, o que é benéfico para o SEO e a usabilidade da página.
